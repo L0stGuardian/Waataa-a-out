@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bebf57adc9a417543b759769afe1ef47, type: 3}
   m_Name: Office_1_Lateral
   m_EditorClassIdentifier: Assembly-CSharp::Material
-  _maxHealth: 210
+  _maxHealth: 105
   _fireDamage: 1
   _percentageToIgnite: 50
   _timeToBurn: 60

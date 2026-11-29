@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bebf57adc9a417543b759769afe1ef47, type: 3}
   m_Name: Chair_2_Lateral_Material
   m_EditorClassIdentifier: Assembly-CSharp::Material
-  _maxHealth: 130
+  _maxHealth: 75
   _fireDamage: 1
   _percentageToIgnite: 60
   _timeToBurn: 30

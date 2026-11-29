@@ -376,7 +376,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: b1a6e467e50b3304090e0cd7e61db3e4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
-  _maxJumpStrength: 7
+  _maximumJumpStrength: 7
   _jumpStrengthModifier: 5
   _playerRigidBody: {fileID: 1817209528746778456}
   _playerAnimator: {fileID: 3365073821632199838}
@@ -387,8 +387,8 @@ MonoBehaviour:
   _maxRandomImbalance: 120
   _smoothRotationSpeed: 100
   _rotationSpeed: 100
+  _radius: 0
   _overlapCenter: {fileID: 6477716203614284104}
-  _radio: 0.2
   _ground:
     serializedVersion: 2
     m_Bits: 8
@@ -527,16 +527,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d8fc3b84348aa1644b9aa18637aab04f, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TouchTest
+  _maximumJumpStrength: 5
+  _jumpStrengthModifier: 5
   _playerRigidBody: {fileID: 1817209528746778456}
   _playerAnimator: {fileID: 3365073821632199838}
   _playerInputActions: {fileID: -944628639613478452, guid: b036bd98d11d27f4bb4936e76c2e6734, type: 3}
   _triggerColliderWater: {fileID: 995696886829112995}
+  _jumpSlider: {fileID: 0}
   _jumpStrength: 6
   _overlapCenter: {fileID: 6477716203614284104}
   _ground:
     serializedVersion: 2
     m_Bits: 8
-  _radio: 0.001
+  _radius: 0
   _smoothRotationSpeed: 100
   _rotationSpeed: 100
   _maxRandomImbalance: 120

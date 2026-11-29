@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bebf57adc9a417543b759769afe1ef47, type: 3}
   m_Name: Closet_Material
   m_EditorClassIdentifier: Assembly-CSharp::Material
-  _maxHealth: 250
+  _maxHealth: 125
   _fireDamage: 1
   _percentageToIgnite: 30
   _timeToBurn: 15
