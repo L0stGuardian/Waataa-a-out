@@ -1,0 +1,754 @@
+fileFormatVersion: 2
+guid: caeb21859a6eba3449cff6ea0ce3ad8f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3340783326886324798
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_0
+  - first:
+      213: 2194363245219961446
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_1
+  - first:
+      213: -8592353689302212356
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_2
+  - first:
+      213: -2539823406184238221
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_3
+  - first:
+      213: 11396906115016648
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_4
+  - first:
+      213: -5130376602416594934
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_5
+  - first:
+      213: 6587095788532934365
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_6
+  - first:
+      213: -4262301427331345558
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_7
+  - first:
+      213: 3746162851585604174
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_8
+  - first:
+      213: -953024848665116306
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_9
+  - first:
+      213: -6479833949388501257
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_10
+  - first:
+      213: 5685662573090583863
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_11
+  - first:
+      213: 1207453970636139466
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_12
+  - first:
+      213: -4884614522887564291
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_13
+  - first:
+      213: -8855350713811122992
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_14
+  - first:
+      213: -128644620973422509
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_15
+  - first:
+      213: 5865768206126455877
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_16
+  - first:
+      213: 7042314664624766687
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_17
+  - first:
+      213: 1515174757915730827
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_18
+  - first:
+      213: 6440194510989393064
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_19
+  - first:
+      213: 9202755411533851706
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_20
+  - first:
+      213: -1656284962089626407
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_21
+  - first:
+      213: 6790727159127890814
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_22
+  - first:
+      213: -999687429847015614
+    second: Wataa Out Sprites - wet Office pair 2 out of 2_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_0
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1983
+        width: 378
+        height: 554
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c59461b34723a1d0800000000000000
+      internalID: -3340783326886324798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_1
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 1981
+        width: 368
+        height: 556
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a528bceb1f37e10800000000000000
+      internalID: 2194363245219961446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_2
+      rect:
+        serializedVersion: 2
+        x: 967
+        y: 1983
+        width: 368
+        height: 554
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0ef9408d3d1c880800000000000000
+      internalID: -8592353689302212356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_3
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 1983
+        width: 368
+        height: 554
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3737a22911cb0ccd0800000000000000
+      internalID: -2539823406184238221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_4
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 1979
+        width: 448
+        height: 550
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7268cfc6d782000800000000000000
+      internalID: 11396906115016648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_5
+      rect:
+        serializedVersion: 2
+        x: 2303
+        y: 1979
+        width: 450
+        height: 310
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00cbf879ad3dc8b0800000000000000
+      internalID: -5130376602416594934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_6
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 1311
+        width: 396
+        height: 554
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd62af048b01a6b50800000000000000
+      internalID: 6587095788532934365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_7
+      rect:
+        serializedVersion: 2
+        x: 485
+        y: 1311
+        width: 368
+        height: 554
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a63564a3f6349d4c0800000000000000
+      internalID: -4262301427331345558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_8
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 1311
+        width: 376
+        height: 554
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a3687f34b0df330800000000000000
+      internalID: 3746162851585604174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_9
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 1311
+        width: 368
+        height: 554
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61023113fc26c2f0800000000000000
+      internalID: -953024848665116306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_10
+      rect:
+        serializedVersion: 2
+        x: 1851
+        y: 1311
+        width: 368
+        height: 554
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fe8e2bca510316a0800000000000000
+      internalID: -6479833949388501257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_11
+      rect:
+        serializedVersion: 2
+        x: 2277
+        y: 1311
+        width: 368
+        height: 554
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7353ccd7cf787ee40800000000000000
+      internalID: 5685662573090583863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_12
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 663
+        width: 368
+        height: 500
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acbe66a2dfcb1c010800000000000000
+      internalID: 1207453970636139466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_13
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 663
+        width: 368
+        height: 500
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df39292a8fc563cb0800000000000000
+      internalID: -4884614522887564291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_14
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 663
+        width: 368
+        height: 500
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d449c581797b1580800000000000000
+      internalID: -8855350713811122992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_15
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 663
+        width: 368
+        height: 500
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3584d981666f63ef0800000000000000
+      internalID: -128644620973422509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_16
+      rect:
+        serializedVersion: 2
+        x: 1839
+        y: 663
+        width: 368
+        height: 500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c92f4fa15676150800000000000000
+      internalID: 5865768206126455877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_17
+      rect:
+        serializedVersion: 2
+        x: 2259
+        y: 663
+        width: 368
+        height: 500
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdebb7d20e35bb160800000000000000
+      internalID: 7042314664624766687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_18
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 55
+        width: 372
+        height: 500
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b83a4322a6bf60510800000000000000
+      internalID: 1515174757915730827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_19
+      rect:
+        serializedVersion: 2
+        x: 467
+        y: 55
+        width: 368
+        height: 500
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ac71ff39ca206950800000000000000
+      internalID: 6440194510989393064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_20
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 55
+        width: 368
+        height: 500
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c674bd941c6bf70800000000000000
+      internalID: 9202755411533851706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_21
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 55
+        width: 368
+        height: 500
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d493d33a91b309e0800000000000000
+      internalID: -1656284962089626407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_22
+      rect:
+        serializedVersion: 2
+        x: 1829
+        y: 63
+        width: 366
+        height: 502
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7b5a665f528d3e50800000000000000
+      internalID: 6790727159127890814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - wet Office pair 2 out of 2_23
+      rect:
+        serializedVersion: 2
+        x: 2247
+        y: 63
+        width: 368
+        height: 474
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f9b8144956022f0800000000000000
+      internalID: -999687429847015614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8083ab0172842d54594531ae81b5a23b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wataa Out Sprites - wet Office pair 2 out of 2_0: -3340783326886324798
+      Wataa Out Sprites - wet Office pair 2 out of 2_1: 2194363245219961446
+      Wataa Out Sprites - wet Office pair 2 out of 2_10: -6479833949388501257
+      Wataa Out Sprites - wet Office pair 2 out of 2_11: 5685662573090583863
+      Wataa Out Sprites - wet Office pair 2 out of 2_12: 1207453970636139466
+      Wataa Out Sprites - wet Office pair 2 out of 2_13: -4884614522887564291
+      Wataa Out Sprites - wet Office pair 2 out of 2_14: -8855350713811122992
+      Wataa Out Sprites - wet Office pair 2 out of 2_15: -128644620973422509
+      Wataa Out Sprites - wet Office pair 2 out of 2_16: 5865768206126455877
+      Wataa Out Sprites - wet Office pair 2 out of 2_17: 7042314664624766687
+      Wataa Out Sprites - wet Office pair 2 out of 2_18: 1515174757915730827
+      Wataa Out Sprites - wet Office pair 2 out of 2_19: 6440194510989393064
+      Wataa Out Sprites - wet Office pair 2 out of 2_2: -8592353689302212356
+      Wataa Out Sprites - wet Office pair 2 out of 2_20: 9202755411533851706
+      Wataa Out Sprites - wet Office pair 2 out of 2_21: -1656284962089626407
+      Wataa Out Sprites - wet Office pair 2 out of 2_22: 6790727159127890814
+      Wataa Out Sprites - wet Office pair 2 out of 2_23: -999687429847015614
+      Wataa Out Sprites - wet Office pair 2 out of 2_3: -2539823406184238221
+      Wataa Out Sprites - wet Office pair 2 out of 2_4: 11396906115016648
+      Wataa Out Sprites - wet Office pair 2 out of 2_5: -5130376602416594934
+      Wataa Out Sprites - wet Office pair 2 out of 2_6: 6587095788532934365
+      Wataa Out Sprites - wet Office pair 2 out of 2_7: -4262301427331345558
+      Wataa Out Sprites - wet Office pair 2 out of 2_8: 3746162851585604174
+      Wataa Out Sprites - wet Office pair 2 out of 2_9: -953024848665116306
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

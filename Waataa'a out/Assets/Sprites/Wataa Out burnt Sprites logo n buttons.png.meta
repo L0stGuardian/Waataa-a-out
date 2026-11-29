@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: 3c5f6908a502432438b8906f7c1063fb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5831366050630141103
+    second: Wataa Out burnt Sprites logo n buttons_0
+  - first:
+      213: 5732241044629707515
+    second: Wataa Out burnt Sprites logo n buttons_1
+  - first:
+      213: 654151732337540732
+    second: Wataa Out burnt Sprites logo n buttons_2
+  - first:
+      213: 1614901469059809239
+    second: Wataa Out burnt Sprites logo n buttons_3
+  - first:
+      213: 7238129882944399851
+    second: Wataa Out burnt Sprites logo n buttons_4
+  - first:
+      213: -6381610122591580861
+    second: Wataa Out burnt Sprites logo n buttons_5
+  - first:
+      213: 504925261367164855
+    second: Wataa Out burnt Sprites logo n buttons_6
+  - first:
+      213: -3015681801539563270
+    second: Wataa Out burnt Sprites logo n buttons_7
+  - first:
+      213: 3710327599624796354
+    second: Wataa Out burnt Sprites logo n buttons_8
+  - first:
+      213: 2951476791106884090
+    second: Wataa Out burnt Sprites logo n buttons_9
+  - first:
+      213: -772379262492733996
+    second: Wataa Out burnt Sprites logo n buttons_10
+  - first:
+      213: 5544680141371703932
+    second: Wataa Out burnt Sprites logo n buttons_11
+  - first:
+      213: 6691293171672382673
+    second: Wataa Out burnt Sprites logo n buttons_12
+  - first:
+      213: 6616244346834278900
+    second: Wataa Out burnt Sprites logo n buttons_13
+  - first:
+      213: -149946112143379645
+    second: Wataa Out burnt Sprites logo n buttons_14
+  - first:
+      213: 5696746583773563153
+    second: Wataa Out burnt Sprites logo n buttons_15
+  - first:
+      213: 536249853377409910
+    second: Wataa Out burnt Sprites logo n buttons_16
+  - first:
+      213: 2395107426206963132
+    second: Wataa Out burnt Sprites logo n buttons_17
+  - first:
+      213: -7839417834557196052
+    second: Wataa Out burnt Sprites logo n buttons_18
+  - first:
+      213: 5185121701423108974
+    second: Wataa Out burnt Sprites logo n buttons_19
+  - first:
+      213: 8445464367063164548
+    second: Wataa Out burnt Sprites logo n buttons_20
+  - first:
+      213: 754572954305794876
+    second: Wataa Out burnt Sprites logo n buttons_21
+  - first:
+      213: 7016854529707833730
+    second: Wataa Out burnt Sprites logo n buttons_22
+  - first:
+      213: -4269087078579206913
+    second: Wataa Out burnt Sprites logo n buttons_23
+  - first:
+      213: 968917474665669131
+    second: Wataa Out burnt Sprites logo n buttons_24
+  - first:
+      213: 6915447615791739037
+    second: Wataa Out burnt Sprites logo n buttons_25
+  - first:
+      213: -7603928141673287433
+    second: Wataa Out burnt Sprites logo n buttons_26
+  - first:
+      213: 5335649628574089424
+    second: Wataa Out burnt Sprites logo n buttons_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 743
+        height: 4096
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa40513f68c2de050800000000000000
+      internalID: 5831366050630141103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_1
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 3711
+        width: 234
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfa51100cd20d8f40800000000000000
+      internalID: 5732241044629707515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_2
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 3711
+        width: 240
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e7f23e883041900800000000000000
+      internalID: 654151732337540732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_3
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 3647
+        width: 308
+        height: 402
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dff09a7458496610800000000000000
+      internalID: 1614901469059809239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_4
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 3647
+        width: 258
+        height: 406
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be96a0f77c0037460800000000000000
+      internalID: 7238129882944399851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_5
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 3647
+        width: 278
+        height: 342
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d44eb9767ff67a0800000000000000
+      internalID: -6381610122591580861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_6
+      rect:
+        serializedVersion: 2
+        x: 1625
+        y: 3647
+        width: 280
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bf39e999dad10700800000000000000
+      internalID: 504925261367164855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_7
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 3293
+        width: 234
+        height: 366
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af0df9711652626d0800000000000000
+      internalID: -3015681801539563270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_8
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 3647
+        width: 64
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8b6ff2b4bbd7330800000000000000
+      internalID: 3710327599624796354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_9
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 3293
+        width: 242
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af15cb00180c5f820800000000000000
+      internalID: 2951476791106884090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_10
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 3295
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dd0e3b2725f745f0800000000000000
+      internalID: -772379262492733996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_11
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 3295
+        width: 220
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c728f9b2639a2fc40800000000000000
+      internalID: 5544680141371703932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_12
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 3295
+        width: 304
+        height: 282
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc778900bf3cdc50800000000000000
+      internalID: 6691293171672382673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_13
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 3295
+        width: 244
+        height: 318
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f95e38dd2f91db50800000000000000
+      internalID: 6616244346834278900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_14
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 3295
+        width: 244
+        height: 310
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3433e323ec84bedf0800000000000000
+      internalID: -149946112143379645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_15
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 2945
+        width: 484
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1194e35d5d8ee0f40800000000000000
+      internalID: 5696746583773563153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_16
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 2431
+        width: 750
+        height: 838
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6737a658664217700800000000000000
+      internalID: 536249853377409910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_17
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 1763
+        width: 734
+        height: 598
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb557f9a3812d3120800000000000000
+      internalID: 2395107426206963132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_18
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 1727
+        width: 898
+        height: 646
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce83b55b30bc43390800000000000000
+      internalID: -7839417834557196052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_19
+      rect:
+        serializedVersion: 2
+        x: 167
+        y: 883
+        width: 1824
+        height: 750
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e635e7a27b045f740800000000000000
+      internalID: 5185121701423108974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_20
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 533
+        width: 734
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 486e40a8811543570800000000000000
+      internalID: 8445464367063164548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_21
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 531
+        width: 734
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c339382aa18c87a00800000000000000
+      internalID: 754572954305794876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_22
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 335
+        width: 734
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28973d39400e06160800000000000000
+      internalID: 7016854529707833730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_23
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 335
+        width: 734
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4831eabe721c4c0800000000000000
+      internalID: -4269087078579206913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_24
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 127
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02ad164f49427d00800000000000000
+      internalID: 968917474665669131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_25
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 127
+        width: 194
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d90b61a87fa98ff50800000000000000
+      internalID: 6915447615791739037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_26
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 127
+        width: 734
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0b7f974ab697690800000000000000
+      internalID: -7603928141673287433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out burnt Sprites logo n buttons_27
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 127
+        width: 734
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d08a1551190c0a40800000000000000
+      internalID: 5335649628574089424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wataa Out burnt Sprites logo n buttons_0: 5831366050630141103
+      Wataa Out burnt Sprites logo n buttons_1: 5732241044629707515
+      Wataa Out burnt Sprites logo n buttons_10: -772379262492733996
+      Wataa Out burnt Sprites logo n buttons_11: 5544680141371703932
+      Wataa Out burnt Sprites logo n buttons_12: 6691293171672382673
+      Wataa Out burnt Sprites logo n buttons_13: 6616244346834278900
+      Wataa Out burnt Sprites logo n buttons_14: -149946112143379645
+      Wataa Out burnt Sprites logo n buttons_15: 5696746583773563153
+      Wataa Out burnt Sprites logo n buttons_16: 536249853377409910
+      Wataa Out burnt Sprites logo n buttons_17: 2395107426206963132
+      Wataa Out burnt Sprites logo n buttons_18: -7839417834557196052
+      Wataa Out burnt Sprites logo n buttons_19: 5185121701423108974
+      Wataa Out burnt Sprites logo n buttons_2: 654151732337540732
+      Wataa Out burnt Sprites logo n buttons_20: 8445464367063164548
+      Wataa Out burnt Sprites logo n buttons_21: 754572954305794876
+      Wataa Out burnt Sprites logo n buttons_22: 7016854529707833730
+      Wataa Out burnt Sprites logo n buttons_23: -4269087078579206913
+      Wataa Out burnt Sprites logo n buttons_24: 968917474665669131
+      Wataa Out burnt Sprites logo n buttons_25: 6915447615791739037
+      Wataa Out burnt Sprites logo n buttons_26: -7603928141673287433
+      Wataa Out burnt Sprites logo n buttons_27: 5335649628574089424
+      Wataa Out burnt Sprites logo n buttons_3: 1614901469059809239
+      Wataa Out burnt Sprites logo n buttons_4: 7238129882944399851
+      Wataa Out burnt Sprites logo n buttons_5: -6381610122591580861
+      Wataa Out burnt Sprites logo n buttons_6: 504925261367164855
+      Wataa Out burnt Sprites logo n buttons_7: -3015681801539563270
+      Wataa Out burnt Sprites logo n buttons_8: 3710327599624796354
+      Wataa Out burnt Sprites logo n buttons_9: 2951476791106884090
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

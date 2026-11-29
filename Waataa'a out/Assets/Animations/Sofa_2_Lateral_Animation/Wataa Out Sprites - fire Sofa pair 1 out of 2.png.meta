@@ -1,0 +1,794 @@
+fileFormatVersion: 2
+guid: 6b1bae856915f5647b4339f0c8337d55
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9116468184208470186
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_0
+  - first:
+      213: -824775200887049329
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_1
+  - first:
+      213: 3325146465054551064
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_2
+  - first:
+      213: 261566437530644396
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_3
+  - first:
+      213: -3544106571108791195
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_4
+  - first:
+      213: -5915671755547086499
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_5
+  - first:
+      213: 8400619957752104413
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_6
+  - first:
+      213: -7308459679094579010
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_7
+  - first:
+      213: -6304387525803514743
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_8
+  - first:
+      213: -6438259982468876640
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_9
+  - first:
+      213: -2856003987880347050
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_10
+  - first:
+      213: 515203653640345190
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_11
+  - first:
+      213: -3902359996862712421
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_12
+  - first:
+      213: -7018930356243296862
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_13
+  - first:
+      213: -5450704289787555794
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_14
+  - first:
+      213: -3091480709313082395
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_15
+  - first:
+      213: 664730597499078210
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_16
+  - first:
+      213: -880008369147468706
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_17
+  - first:
+      213: 2462544829396189976
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_18
+  - first:
+      213: -2823207788503076653
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_19
+  - first:
+      213: 6400395978366506996
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_20
+  - first:
+      213: -510101683052758907
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_21
+  - first:
+      213: 3678102663725297043
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_22
+  - first:
+      213: -8237573242880940580
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_23
+  - first:
+      213: -6908164144103573253
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_24
+  - first:
+      213: 2121913785623961017
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_25
+  - first:
+      213: 3087365566545486952
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_26
+  - first:
+      213: -5126014695220164004
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_27
+  - first:
+      213: -388895874452054516
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_28
+  - first:
+      213: 7669638372063129713
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_29
+  - first:
+      213: -5839287642080080587
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_30
+  - first:
+      213: -7366834812440117133
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_31
+  - first:
+      213: 6977338884957805738
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_32
+  - first:
+      213: -5169596002861150398
+    second: Wataa Out Sprites - fire Sofa pair 1 out of 2_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_0
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 2303
+        width: 422
+        height: 608
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa075ed2383348e70800000000000000
+      internalID: 9116468184208470186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_1
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 2303
+        width: 350
+        height: 608
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f83739b135fcd84f0800000000000000
+      internalID: -824775200887049329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_2
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 2295
+        width: 422
+        height: 608
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ce8b3b71b452e20800000000000000
+      internalID: 3325146465054551064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_3
+      rect:
+        serializedVersion: 2
+        x: 1369
+        y: 2295
+        width: 350
+        height: 608
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cafad220a4541a300800000000000000
+      internalID: 261566437530644396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_4
+      rect:
+        serializedVersion: 2
+        x: 1925
+        y: 2303
+        width: 422
+        height: 608
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56cceeed9ddc0dec0800000000000000
+      internalID: -3544106571108791195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_5
+      rect:
+        serializedVersion: 2
+        x: 2381
+        y: 2303
+        width: 350
+        height: 608
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51fdc281ef47eda0800000000000000
+      internalID: -5915671755547086499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_6
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 1549
+        width: 422
+        height: 608
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd50fdad75ff49470800000000000000
+      internalID: 8400619957752104413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_7
+      rect:
+        serializedVersion: 2
+        x: 495
+        y: 1549
+        width: 356
+        height: 608
+      alignment: 9
+      pivot: {x: 0.971, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb06d4cc4a2239a90800000000000000
+      internalID: -7308459679094579010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_8
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 1541
+        width: 422
+        height: 608
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 984e31682f05288a0800000000000000
+      internalID: -6304387525803514743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_9
+      rect:
+        serializedVersion: 2
+        x: 1375
+        y: 1541
+        width: 362
+        height: 608
+      alignment: 9
+      pivot: {x: 0.971, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6745548a4b6a6a0800000000000000
+      internalID: -6438259982468876640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_11
+      rect:
+        serializedVersion: 2
+        x: 1889
+        y: 1541
+        width: 498
+        height: 598
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 666573a4efe562700800000000000000
+      internalID: 515203653640345190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_12
+      rect:
+        serializedVersion: 2
+        x: 2387
+        y: 1539
+        width: 382
+        height: 608
+      alignment: 9
+      pivot: {x: 0.95, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b95bd49224808d9c0800000000000000
+      internalID: -3902359996862712421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_14
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 907
+        width: 454
+        height: 510
+      alignment: 9
+      pivot: {x: 0.985, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e20d387d3553b54b0800000000000000
+      internalID: -5450704289787555794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_16
+      rect:
+        serializedVersion: 2
+        x: 1289
+        y: 907
+        width: 450
+        height: 519
+      alignment: 9
+      pivot: {x: 0.985, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246044fd4f8993900800000000000000
+      internalID: 664730597499078210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_17
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 907
+        width: 342
+        height: 492
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54289dfc0599c3f0800000000000000
+      internalID: -880008369147468706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_18
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 907
+        width: 350
+        height: 503
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81382a7a977bc2220800000000000000
+      internalID: 2462544829396189976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_19
+      rect:
+        serializedVersion: 2
+        x: 1883
+        y: 905
+        width: 326
+        height: 422
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d0782f6973f1d8d0800000000000000
+      internalID: -2823207788503076653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_20
+      rect:
+        serializedVersion: 2
+        x: 2213
+        y: 905
+        width: 446
+        height: 422
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7df584b36c2d850800000000000000
+      internalID: 6400395978366506996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_21
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 285
+        width: 338
+        height: 505
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588bf4ec831cbe8f0800000000000000
+      internalID: -510101683052758907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_23
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 285
+        width: 450
+        height: 519
+      alignment: 9
+      pivot: {x: 0.985, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5a1d6b7c24ead80800000000000000
+      internalID: -8237573242880940580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_28
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 277
+        width: 346
+        height: 505
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e9bac334d5a9af0800000000000000
+      internalID: -388895874452054516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_30
+      rect:
+        serializedVersion: 2
+        x: 1287
+        y: 277
+        width: 446
+        height: 521
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d0d70d3dea6fea0800000000000000
+      internalID: -5839287642080080587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_32
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 277
+        width: 396
+        height: 450
+      alignment: 8
+      pivot: {x: 1, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aac1e639fbc74d060800000000000000
+      internalID: 6977338884957805738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wataa Out Sprites - fire Sofa pair 1 out of 2_33
+      rect:
+        serializedVersion: 2
+        x: 2219
+        y: 277
+        width: 456
+        height: 420
+      alignment: 9
+      pivot: {x: 0.969, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f8e2933d7e148b0800000000000000
+      internalID: -5169596002861150398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: e787002aa28b9ad4383c3abd510b35ae
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_0: 9116468184208470186
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_1: -824775200887049329
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_10: -2856003987880347050
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_11: 515203653640345190
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_12: -3902359996862712421
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_13: -7018930356243296862
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_14: -5450704289787555794
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_15: -3091480709313082395
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_16: 664730597499078210
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_17: -880008369147468706
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_18: 2462544829396189976
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_19: -2823207788503076653
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_2: 3325146465054551064
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_20: 6400395978366506996
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_21: -510101683052758907
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_22: 3678102663725297043
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_23: -8237573242880940580
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_24: -6908164144103573253
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_25: 2121913785623961017
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_26: 3087365566545486952
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_27: -5126014695220164004
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_28: -388895874452054516
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_29: 7669638372063129713
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_3: 261566437530644396
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_30: -5839287642080080587
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_31: -7366834812440117133
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_32: 6977338884957805738
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_33: -5169596002861150398
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_4: -3544106571108791195
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_5: -5915671755547086499
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_6: 8400619957752104413
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_7: -7308459679094579010
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_8: -6304387525803514743
+      Wataa Out Sprites - fire Sofa pair 1 out of 2_9: -6438259982468876640
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
