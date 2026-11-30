@@ -1,0 +1,1615 @@
+fileFormatVersion: 2
+guid: 662411016fb450b44895f73fe0953c99
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7138822270724486469
+    second: Wata'a Out Sprites 2_0
+  - first:
+      213: -1709582853731855893
+    second: Wata'a Out Sprites 2_1
+  - first:
+      213: -606133481016107121
+    second: Wata'a Out Sprites 2_2
+  - first:
+      213: -2261447453567400970
+    second: Wata'a Out Sprites 2_3
+  - first:
+      213: -3561035759591670852
+    second: Wata'a Out Sprites 2_4
+  - first:
+      213: -6647374418370111152
+    second: Wata'a Out Sprites 2_5
+  - first:
+      213: 5468529118059328915
+    second: Wata'a Out Sprites 2_6
+  - first:
+      213: 8863032557039505188
+    second: Wata'a Out Sprites 2_7
+  - first:
+      213: 2795598788172659775
+    second: Wata'a Out Sprites 2_8
+  - first:
+      213: 9174659178236993699
+    second: Wata'a Out Sprites 2_9
+  - first:
+      213: 104973056794922944
+    second: Wata'a Out Sprites 2_10
+  - first:
+      213: -8170152911508149355
+    second: Wata'a Out Sprites 2_11
+  - first:
+      213: -1657429529075468452
+    second: Wata'a Out Sprites 2_12
+  - first:
+      213: -8498677445836422268
+    second: Wata'a Out Sprites 2_13
+  - first:
+      213: 2567183702894091482
+    second: Wata'a Out Sprites 2_14
+  - first:
+      213: 7102891716113839430
+    second: Wata'a Out Sprites 2_15
+  - first:
+      213: -3534588668427860004
+    second: Wata'a Out Sprites 2_16
+  - first:
+      213: 4762125892417918123
+    second: Wata'a Out Sprites 2_17
+  - first:
+      213: -5645171648031089808
+    second: Wata'a Out Sprites 2_18
+  - first:
+      213: -6342656365467493217
+    second: Wata'a Out Sprites 2_19
+  - first:
+      213: 7355851796311827809
+    second: Wata'a Out Sprites 2_20
+  - first:
+      213: -5038557669598199073
+    second: Wata'a Out Sprites 2_21
+  - first:
+      213: 5476202585494197099
+    second: Wata'a Out Sprites 2_22
+  - first:
+      213: 3741624090055996914
+    second: Wata'a Out Sprites 2_23
+  - first:
+      213: -6502736240124537719
+    second: Wata'a Out Sprites 2_24
+  - first:
+      213: 8339954918337327262
+    second: Wata'a Out Sprites 2_25
+  - first:
+      213: -4725499983565592690
+    second: Wata'a Out Sprites 2_26
+  - first:
+      213: 7792715728063182376
+    second: Wata'a Out Sprites 2_27
+  - first:
+      213: 3778935113136973950
+    second: Wata'a Out Sprites 2_28
+  - first:
+      213: 3030651131674000078
+    second: Wata'a Out Sprites 2_29
+  - first:
+      213: -5147903048574233857
+    second: Wata'a Out Sprites 2_30
+  - first:
+      213: 2131211221766122796
+    second: Wata'a Out Sprites 2_31
+  - first:
+      213: -5373375299554134609
+    second: Wata'a Out Sprites 2_32
+  - first:
+      213: -4611663380747910452
+    second: Wata'a Out Sprites 2_33
+  - first:
+      213: -3194744618399731702
+    second: Wata'a Out Sprites 2_34
+  - first:
+      213: -4071129392318974938
+    second: Wata'a Out Sprites 2_35
+  - first:
+      213: 4890698801686801836
+    second: Wata'a Out Sprites 2_36
+  - first:
+      213: -6866239255038151856
+    second: Wata'a Out Sprites 2_37
+  - first:
+      213: 3835116402979579335
+    second: Wata'a Out Sprites 2_38
+  - first:
+      213: -2998088843530365976
+    second: Wata'a Out Sprites 2_39
+  - first:
+      213: -5191309774109868037
+    second: Wata'a Out Sprites 2_40
+  - first:
+      213: 6742062533909849946
+    second: Wata'a Out Sprites 2_41
+  - first:
+      213: -3734340789059470980
+    second: Wata'a Out Sprites 2_42
+  - first:
+      213: -8795203238958511330
+    second: Wata'a Out Sprites 2_43
+  - first:
+      213: -4248759503691680509
+    second: Wata'a Out Sprites 2_44
+  - first:
+      213: -4916919667357461263
+    second: Wata'a Out Sprites 2_45
+  - first:
+      213: -256688141880832800
+    second: Wata'a Out Sprites 2_46
+  - first:
+      213: -3576760862988790807
+    second: Wata'a Out Sprites 2_47
+  - first:
+      213: -2540845484643201969
+    second: Wata'a Out Sprites 2_48
+  - first:
+      213: -6957571901460422781
+    second: Wata'a Out Sprites 2_49
+  - first:
+      213: -1983783093263740857
+    second: Wata'a Out Sprites 2_50
+  - first:
+      213: 3686109571997882942
+    second: Wata'a Out Sprites 2_51
+  - first:
+      213: -4647660436918466895
+    second: Wata'a Out Sprites 2_52
+  - first:
+      213: 7615539586537051122
+    second: Wata'a Out Sprites 2_53
+  - first:
+      213: -4524584106323523561
+    second: Wata'a Out Sprites 2_54
+  - first:
+      213: 8600835131993141795
+    second: Wata'a Out Sprites 2_55
+  - first:
+      213: 2582471162165490150
+    second: Wata'a Out Sprites 2_56
+  - first:
+      213: 2167249922651247322
+    second: Wata'a Out Sprites 2_57
+  - first:
+      213: 3931727765844725523
+    second: Wata'a Out Sprites 2_58
+  - first:
+      213: -7177726013200966653
+    second: Wata'a Out Sprites 2_59
+  - first:
+      213: 210338720799508585
+    second: Wata'a Out Sprites 2_60
+  - first:
+      213: 3469265960010010062
+    second: Wata'a Out Sprites 2_61
+  - first:
+      213: -2634652054502199693
+    second: Wata'a Out Sprites 2_62
+  - first:
+      213: -20271252008267255
+    second: Wata'a Out Sprites 2_63
+  - first:
+      213: -9131531563883579205
+    second: Wata'a Out Sprites 2_64
+  - first:
+      213: -780793183991498324
+    second: Wata'a Out Sprites 2_65
+  - first:
+      213: 275157995177563145
+    second: Wata'a Out Sprites 2_66
+  - first:
+      213: -3497418260921218021
+    second: Wata'a Out Sprites 2_67
+  - first:
+      213: 5948175508426752815
+    second: Wata'a Out Sprites 2_68
+  - first:
+      213: 5653850805924266097
+    second: Wata'a Out Sprites 2_69
+  - first:
+      213: 6573314083413814596
+    second: Wata'a Out Sprites 2_70
+  - first:
+      213: 3117785159172712592
+    second: Wata'a Out Sprites 2_71
+  - first:
+      213: 4578878065207163359
+    second: Wata'a Out Sprites 2_72
+  - first:
+      213: 4055066200076998169
+    second: Wata'a Out Sprites 2_73
+  - first:
+      213: -6179934924778238207
+    second: Wata'a Out Sprites 2_74
+  - first:
+      213: -721824933595752134
+    second: Wata'a Out Sprites 2_75
+  - first:
+      213: -6239920985507690615
+    second: Wata'a Out Sprites 2_76
+  - first:
+      213: 5173371976764166540
+    second: Wata'a Out Sprites 2_77
+  - first:
+      213: 9108686830382670072
+    second: Wata'a Out Sprites 2_78
+  - first:
+      213: 4194876147679168893
+    second: Wata'a Out Sprites 2_79
+  - first:
+      213: -5997193032535205161
+    second: Wata'a Out Sprites 2_80
+  - first:
+      213: -9151107928356128476
+    second: Wata'a Out Sprites 2_81
+  - first:
+      213: -4334952890267601339
+    second: Wata'a Out Sprites 2_82
+  - first:
+      213: 5870938488022158612
+    second: Wata'a Out Sprites 2_83
+  - first:
+      213: 7245934962280470724
+    second: Wata'a Out Sprites 2_84
+  - first:
+      213: -4774387289463506024
+    second: Wata'a Out Sprites 2_85
+  - first:
+      213: -3094008415435517635
+    second: Wata'a Out Sprites 2_86
+  - first:
+      213: -2025972572448072754
+    second: Wata'a Out Sprites 2_87
+  - first:
+      213: 7289676092035522138
+    second: Wata'a Out Sprites 2_88
+  - first:
+      213: -7243877801522847617
+    second: Wata'a Out Sprites 2_89
+  - first:
+      213: -6650489444600487503
+    second: Wata'a Out Sprites 2_90
+  - first:
+      213: -4555968930137821536
+    second: Wata'a Out Sprites 2_91
+  - first:
+      213: -8552973444996479641
+    second: Wata'a Out Sprites 2_92
+  - first:
+      213: -1455617343695579249
+    second: Wata'a Out Sprites 2_93
+  - first:
+      213: 4013165896064163792
+    second: Wata'a Out Sprites 2_94
+  - first:
+      213: 5503062017206074734
+    second: Wata'a Out Sprites 2_95
+  - first:
+      213: -7809224246667862427
+    second: Wata'a Out Sprites 2_96
+  - first:
+      213: -9128432808204619195
+    second: Wata'a Out Sprites 2_97
+  - first:
+      213: 3897860920737481416
+    second: Wata'a Out Sprites 2_98
+  - first:
+      213: -4116320716435064908
+    second: Wata'a Out Sprites 2_99
+  - first:
+      213: 4782647744608449960
+    second: Wata'a Out Sprites 2_100
+  - first:
+      213: -809808503043011332
+    second: Wata'a Out Sprites 2_101
+  - first:
+      213: 1636429185543525621
+    second: Wata'a Out Sprites 2_102
+  - first:
+      213: 5890938297248795749
+    second: Wata'a Out Sprites 2_103
+  - first:
+      213: 7853012325997707502
+    second: Wata'a Out Sprites 2_104
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_0
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 3879
+        width: 174
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5453e293801321360800000000000000
+      internalID: 7138822270724486469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_1
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 3715
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be1d639c3775648e0800000000000000
+      internalID: -1709582853731855893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_2
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 3731
+        width: 10
+        height: 22
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f50997fc49697f0800000000000000
+      internalID: -606133481016107121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_3
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 3747
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f347ebc589bd90e0800000000000000
+      internalID: -2261447453567400970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_4
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 3747
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbb331508d8a49ec0800000000000000
+      internalID: -3561035759591670852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_5
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 3739
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 059d7009f28cfb3a0800000000000000
+      internalID: -6647374418370111152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_6
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 3739
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3957ec5624e14eb40800000000000000
+      internalID: 5468529118059328915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_7
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 3563
+        width: 138
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fcf0bf621dffa70800000000000000
+      internalID: 8863032557039505188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_8
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 3735
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3c3b8f3946fbc620800000000000000
+      internalID: 2795598788172659775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_9
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 3563
+        width: 138
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a0e716c9efe25f70800000000000000
+      internalID: 9174659178236993699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_10
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 3715
+        width: 10
+        height: 26
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cf8f316070f47100800000000000000
+      internalID: 104973056794922944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_11
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 3563
+        width: 130
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59beeecd639cd9e80800000000000000
+      internalID: -8170152911508149355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_12
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 3739
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c57b63fef90aff8e0800000000000000
+      internalID: -1657429529075468452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_13
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 3739
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483cb4414e1ae0a80800000000000000
+      internalID: -8498677445836422268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_14
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 3727
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc9c2ce9f770a320800000000000000
+      internalID: 2567183702894091482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_15
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 3563
+        width: 126
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 645b701126a829260800000000000000
+      internalID: 7102891716113839430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_16
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 3563
+        width: 118
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd78c37455e92fec0800000000000000
+      internalID: -3534588668427860004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_17
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 3723
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba49241b448761240800000000000000
+      internalID: 4762125892417918123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_18
+      rect:
+        serializedVersion: 2
+        x: 879
+        y: 3563
+        width: 114
+        height: 174
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b1007ab4258a1b0800000000000000
+      internalID: -5645171648031089808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_19
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 3563
+        width: 122
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9c90f3f3ab5af7a0800000000000000
+      internalID: -6342656365467493217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_20
+      rect:
+        serializedVersion: 2
+        x: 1267
+        y: 3723
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 165e59b5c3c351660800000000000000
+      internalID: 7355851796311827809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_21
+      rect:
+        serializedVersion: 2
+        x: 1183
+        y: 3563
+        width: 130
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd28743be72731ab0800000000000000
+      internalID: -5038557669598199073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_22
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 3683
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b631572cc316ffb40800000000000000
+      internalID: 5476202585494197099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_23
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 3671
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5f4d2394bece330800000000000000
+      internalID: 3741624090055996914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_24
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 3659
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9845153b7d3a1c5a0800000000000000
+      internalID: -6502736240124537719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_25
+      rect:
+        serializedVersion: 2
+        x: 1395
+        y: 3647
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90b44eafc87db370800000000000000
+      internalID: 8339954918337327262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_26
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 2975
+        width: 222
+        height: 366
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e87657d3dc6ab6eb0800000000000000
+      internalID: -4725499983565592690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_27
+      rect:
+        serializedVersion: 2
+        x: 351
+        y: 2975
+        width: 230
+        height: 366
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8263ec6caa9452c60800000000000000
+      internalID: 7792715728063182376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_28
+      rect:
+        serializedVersion: 2
+        x: 615
+        y: 2975
+        width: 282
+        height: 406
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78a7c7b679717430800000000000000
+      internalID: 3778935113136973950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_29
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 2975
+        width: 234
+        height: 406
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca709da5290f0a20800000000000000
+      internalID: 3030651131674000078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_30
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 2975
+        width: 246
+        height: 370
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff2159bb379fe88b0800000000000000
+      internalID: -5147903048574233857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_31
+      rect:
+        serializedVersion: 2
+        x: 1603
+        y: 2975
+        width: 246
+        height: 370
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d22b68055939d10800000000000000
+      internalID: 2131211221766122796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_32
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 2543
+        width: 222
+        height: 366
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa5b73962afed65b0800000000000000
+      internalID: -5373375299554134609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_33
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 2543
+        width: 230
+        height: 366
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc208deb6941000c0800000000000000
+      internalID: -4611663380747910452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_34
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 2543
+        width: 218
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00713032bcf9a3d0800000000000000
+      internalID: -3194744618399731702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_35
+      rect:
+        serializedVersion: 2
+        x: 859
+        y: 2543
+        width: 298
+        height: 282
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624fc2033617087c0800000000000000
+      internalID: -4071129392318974938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_36
+      rect:
+        serializedVersion: 2
+        x: 1311
+        y: 2559
+        width: 246
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cad68f9e5a04fd340800000000000000
+      internalID: 4890698801686801836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_37
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 2559
+        width: 246
+        height: 334
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 053bb94c6c736b0a0800000000000000
+      internalID: -6866239255038151856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_38
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 2175
+        width: 678
+        height: 258
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c52fd79c02193530800000000000000
+      internalID: 3835116402979579335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_39
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 2175
+        width: 478
+        height: 258
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e39f44d416a466d0800000000000000
+      internalID: -2998088843530365976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_40
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 1611
+        width: 750
+        height: 838
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfffa23e343c4f7b0800000000000000
+      internalID: -5191309774109868037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_41
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 1711
+        width: 658
+        height: 386
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57aa23572e909d50800000000000000
+      internalID: 6742062533909849946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_42
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 1711
+        width: 226
+        height: 386
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c79bbd576d4fc2cc0800000000000000
+      internalID: -3734340789059470980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_43
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 871
+        width: 714
+        height: 598
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1b438ec04921f580800000000000000
+      internalID: -8795203238958511330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_44
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 835
+        width: 958
+        height: 646
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30574660ebf5905c0800000000000000
+      internalID: -4248759503691680509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_45
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 210
+        width: 644
+        height: 490
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4d60e0d9793cbb0800000000000000
+      internalID: -4916919667357461263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_47
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 207
+        width: 210
+        height: 410
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e3980312facc5ec0800000000000000
+      internalID: -3576760862988790807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_54
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 483
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71845324ab27531c0800000000000000
+      internalID: -4524584106323523561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wata'a Out Sprites 2_81
+      rect:
+        serializedVersion: 2
+        x: 1018
+        y: 404
+        width: 300
+        height: 104
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4297215e2dbb00180800000000000000
+      internalID: -9151107928356128476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 05cbf03852cd77b47979970d5a9d03ea
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Wata'a Out Sprites 2_0: 7138822270724486469
+      Wata'a Out Sprites 2_1: -1709582853731855893
+      Wata'a Out Sprites 2_10: 104973056794922944
+      Wata'a Out Sprites 2_100: 4782647744608449960
+      Wata'a Out Sprites 2_101: -809808503043011332
+      Wata'a Out Sprites 2_102: 1636429185543525621
+      Wata'a Out Sprites 2_103: 5890938297248795749
+      Wata'a Out Sprites 2_104: 7853012325997707502
+      Wata'a Out Sprites 2_11: -8170152911508149355
+      Wata'a Out Sprites 2_12: -1657429529075468452
+      Wata'a Out Sprites 2_13: -8498677445836422268
+      Wata'a Out Sprites 2_14: 2567183702894091482
+      Wata'a Out Sprites 2_15: 7102891716113839430
+      Wata'a Out Sprites 2_16: -3534588668427860004
+      Wata'a Out Sprites 2_17: 4762125892417918123
+      Wata'a Out Sprites 2_18: -5645171648031089808
+      Wata'a Out Sprites 2_19: -6342656365467493217
+      Wata'a Out Sprites 2_2: -606133481016107121
+      Wata'a Out Sprites 2_20: 7355851796311827809
+      Wata'a Out Sprites 2_21: -5038557669598199073
+      Wata'a Out Sprites 2_22: 5476202585494197099
+      Wata'a Out Sprites 2_23: 3741624090055996914
+      Wata'a Out Sprites 2_24: -6502736240124537719
+      Wata'a Out Sprites 2_25: 8339954918337327262
+      Wata'a Out Sprites 2_26: -4725499983565592690
+      Wata'a Out Sprites 2_27: 7792715728063182376
+      Wata'a Out Sprites 2_28: 3778935113136973950
+      Wata'a Out Sprites 2_29: 3030651131674000078
+      Wata'a Out Sprites 2_3: -2261447453567400970
+      Wata'a Out Sprites 2_30: -5147903048574233857
+      Wata'a Out Sprites 2_31: 2131211221766122796
+      Wata'a Out Sprites 2_32: -5373375299554134609
+      Wata'a Out Sprites 2_33: -4611663380747910452
+      Wata'a Out Sprites 2_34: -3194744618399731702
+      Wata'a Out Sprites 2_35: -4071129392318974938
+      Wata'a Out Sprites 2_36: 4890698801686801836
+      Wata'a Out Sprites 2_37: -6866239255038151856
+      Wata'a Out Sprites 2_38: 3835116402979579335
+      Wata'a Out Sprites 2_39: -2998088843530365976
+      Wata'a Out Sprites 2_4: -3561035759591670852
+      Wata'a Out Sprites 2_40: -5191309774109868037
+      Wata'a Out Sprites 2_41: 6742062533909849946
+      Wata'a Out Sprites 2_42: -3734340789059470980
+      Wata'a Out Sprites 2_43: -8795203238958511330
+      Wata'a Out Sprites 2_44: -4248759503691680509
+      Wata'a Out Sprites 2_45: -4916919667357461263
+      Wata'a Out Sprites 2_46: -256688141880832800
+      Wata'a Out Sprites 2_47: -3576760862988790807
+      Wata'a Out Sprites 2_48: -2540845484643201969
+      Wata'a Out Sprites 2_49: -6957571901460422781
+      Wata'a Out Sprites 2_5: -6647374418370111152
+      Wata'a Out Sprites 2_50: -1983783093263740857
+      Wata'a Out Sprites 2_51: 3686109571997882942
+      Wata'a Out Sprites 2_52: -4647660436918466895
+      Wata'a Out Sprites 2_53: 7615539586537051122
+      Wata'a Out Sprites 2_54: -4524584106323523561
+      Wata'a Out Sprites 2_55: 8600835131993141795
+      Wata'a Out Sprites 2_56: 2582471162165490150
+      Wata'a Out Sprites 2_57: 2167249922651247322
+      Wata'a Out Sprites 2_58: 3931727765844725523
+      Wata'a Out Sprites 2_59: -7177726013200966653
+      Wata'a Out Sprites 2_6: 5468529118059328915
+      Wata'a Out Sprites 2_60: 210338720799508585
+      Wata'a Out Sprites 2_61: 3469265960010010062
+      Wata'a Out Sprites 2_62: -2634652054502199693
+      Wata'a Out Sprites 2_63: -20271252008267255
+      Wata'a Out Sprites 2_64: -9131531563883579205
+      Wata'a Out Sprites 2_65: -780793183991498324
+      Wata'a Out Sprites 2_66: 275157995177563145
+      Wata'a Out Sprites 2_67: -3497418260921218021
+      Wata'a Out Sprites 2_68: 5948175508426752815
+      Wata'a Out Sprites 2_69: 5653850805924266097
+      Wata'a Out Sprites 2_7: 8863032557039505188
+      Wata'a Out Sprites 2_70: 6573314083413814596
+      Wata'a Out Sprites 2_71: 3117785159172712592
+      Wata'a Out Sprites 2_72: 4578878065207163359
+      Wata'a Out Sprites 2_73: 4055066200076998169
+      Wata'a Out Sprites 2_74: -6179934924778238207
+      Wata'a Out Sprites 2_75: -721824933595752134
+      Wata'a Out Sprites 2_76: -6239920985507690615
+      Wata'a Out Sprites 2_77: 5173371976764166540
+      Wata'a Out Sprites 2_78: 9108686830382670072
+      Wata'a Out Sprites 2_79: 4194876147679168893
+      Wata'a Out Sprites 2_8: 2795598788172659775
+      Wata'a Out Sprites 2_80: -5997193032535205161
+      Wata'a Out Sprites 2_81: -9151107928356128476
+      Wata'a Out Sprites 2_82: -4334952890267601339
+      Wata'a Out Sprites 2_83: 5870938488022158612
+      Wata'a Out Sprites 2_84: 7245934962280470724
+      Wata'a Out Sprites 2_85: -4774387289463506024
+      Wata'a Out Sprites 2_86: -3094008415435517635
+      Wata'a Out Sprites 2_87: -2025972572448072754
+      Wata'a Out Sprites 2_88: 7289676092035522138
+      Wata'a Out Sprites 2_89: -7243877801522847617
+      Wata'a Out Sprites 2_9: 9174659178236993699
+      Wata'a Out Sprites 2_90: -6650489444600487503
+      Wata'a Out Sprites 2_91: -4555968930137821536
+      Wata'a Out Sprites 2_92: -8552973444996479641
+      Wata'a Out Sprites 2_93: -1455617343695579249
+      Wata'a Out Sprites 2_94: 4013165896064163792
+      Wata'a Out Sprites 2_95: 5503062017206074734
+      Wata'a Out Sprites 2_96: -7809224246667862427
+      Wata'a Out Sprites 2_97: -9128432808204619195
+      Wata'a Out Sprites 2_98: 3897860920737481416
+      Wata'a Out Sprites 2_99: -4116320716435064908
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
