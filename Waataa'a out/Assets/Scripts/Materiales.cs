@@ -1,13 +1,13 @@
-// Sugerencia general de Clean Code: usar if de una sola línea con llaves cuando sea legible.
-
 using System.Collections.Generic;
 using UnityEngine;
 using System.Collections;
 using System.Runtime.CompilerServices;
+using Unity.VisualScripting;
 
 public class Materials : MonoBehaviour, IIgnitable
 {
     [SerializeField] private FireState _actualFireState = FireState.CanBurn;
+    [SerializeField] private FireState _lastFireState = FireState.CanBurn;
     public FireState ActualFireState
     {
         get { return _actualFireState; }
@@ -74,6 +74,7 @@ public class Materials : MonoBehaviour, IIgnitable
         _currentHealth = MaxHealth;
         _lifePercentage = (_currentHealth * 100) / MaxHealth;
         _water = LayerMask.GetMask("Water");
+
     }
     void Start()
     {
@@ -81,6 +82,13 @@ public class Materials : MonoBehaviour, IIgnitable
         _m_Animator = GetComponent<Animator>();
         _m_Animator.SetTrigger("CanBurn");
 
+        CheckSelfStatus();
+        EventBus.AddCountIgnitable(1);
+
+        if(_actualFireState == FireState.CanBurn)
+        {
+            EventBus.ExtinguishedFires(1);
+        }
     }
 
     void Update()
@@ -106,21 +114,20 @@ public class Materials : MonoBehaviour, IIgnitable
         if (_actualFireState == FireState.WaitingToBurnAgain) 
         { 
             _timerToBurnAgain += Time.deltaTime;
+            CheckSelfStatus();
             _m_Animator.ResetTrigger("CanBurn");
             _m_Animator.ResetTrigger("OnFire");
             _m_Animator.SetTrigger("WaitForBurn");
+
+            if (_timerToBurnAgain >= _timeToBurnAgain) 
+            { 
+
+                ChangeStatus(FireState.CanBurn); 
+                _timerToBurnAgain = 0f;
+                _m_Animator.ResetTrigger("WaitForBurn");
+                _m_Animator.SetTrigger("CanBurn");
+            }
         }
-
-        if (_timerToBurnAgain >= _timeToBurnAgain) 
-        { 
-
-            ChangeStatus(FireState.CanBurn); 
-            _timerToBurnAgain = 0f;
-            _m_Animator.ResetTrigger("WaitForBurn");
-            _m_Animator.SetTrigger("CanBurn");
-        }
-
-        
     }
 
     private void OnTriggerEnter2D(Collider2D collision)
@@ -158,22 +165,26 @@ public class Materials : MonoBehaviour, IIgnitable
         switch (fireState)
         {
             case FireState.OnFire:
+                _lastFireState = _actualFireState;
                 _actualFireState = FireState.OnFire;
-                EventBus.ExtinguishedFires(-1);
+                CheckSelfStatus();
                 break;
 
             case FireState.WaitingToBurnAgain:
+                _lastFireState = _actualFireState;
                 _actualFireState = FireState.WaitingToBurnAgain;
-                EventBus.ExtinguishedFires(1);
                 break;
 
             case FireState.CanBurn:
+                _lastFireState = _actualFireState;
                 _actualFireState = FireState.CanBurn;
+                CheckSelfStatus();
                 break;
 
             case FireState.Extinguished:
+                _lastFireState = _actualFireState;
                 _actualFireState = FireState.Extinguished;
-                EventBus.BurnedOutFires(1);
+                CheckSelfStatus();
                 break;
 
             default:
@@ -181,7 +192,13 @@ public class Materials : MonoBehaviour, IIgnitable
         }
     }
 
-    
+    private void CheckSelfStatus()
+    {
+        if(_actualFireState == FireState.OnFire && _actualFireState != _lastFireState) { EventBus.ExtinguishedFires(-1); }
+        else if(_actualFireState == FireState.CanBurn && _actualFireState != _lastFireState) { EventBus.ExtinguishedFires(1); }
+        else if ( _actualFireState == FireState.Extinguished && _actualFireState != _lastFireState) { EventBus.BurnedOutFires(1); }
+        else { return; }
+    }
 
     private void OnDrawGizmos()
     {

@@ -10,6 +10,7 @@ public class IIgnitableCount : MonoBehaviour
 
     private void Awake()
     {
+        DontDestroyOnLoad(this.gameObject);
         if (Instance == null) { Instance = this; }
         else if (Instance != this) { Destroy(this.gameObject); }
         IignitableCount = 0;

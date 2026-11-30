@@ -15,12 +15,6 @@ public class RandomBurn : MonoBehaviour
     private void Awake()
     {
         CheckChildren();
-        
-    }
-
-    void Start()
-    {
-        
         int burnedObjects = UnityEngine.Random.Range(1, _maximimAllowedOfBurnedObjects);
         for (int i = 0; i <= burnedObjects; i++)
         {
@@ -29,12 +23,8 @@ public class RandomBurn : MonoBehaviour
             objectToBurn.GetComponent<IIgnitable>().ChangeStatus(FireState.OnFire);
             Debug.Log("Objeto quemado: "+ ChildrenObject[burn]);
         }
-        
-
-        
     }
 
-  
     void Update()
     {
 
@@ -49,5 +39,4 @@ public class RandomBurn : MonoBehaviour
             ChildrenObject[i] = ObjectParent.transform.GetChild(i).gameObject;
         }
     }
-
 }

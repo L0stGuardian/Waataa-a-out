@@ -1,5 +1,3 @@
-// Sugerencia general de Clean Code: usar if de una sola línea con llaves cuando sea legible.
-
 using UnityEngine;
 using UnityEngine.SceneManagement;
 
@@ -20,7 +18,7 @@ public class ScenesManager : MonoBehaviour
 
     }
 
-    public void LoadLevel2() // Sin abreviaciones
+    public void LoadLevel2()
     {
         if(JsonConverter.Instance.PlayerInfo.canAccessSecondLevel)
         {

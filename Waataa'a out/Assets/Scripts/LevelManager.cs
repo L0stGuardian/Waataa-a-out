@@ -11,8 +11,8 @@ public class LevelManager : MonoBehaviour
     public static LevelManager Instance;
 
     [Header("Counter")]
-    private int _extinguishedFires = 0;
-    private int _burnedOutFires = 0;
+    [SerializeField] private int _extinguishedFires = 0;
+    [SerializeField] private int _burnedOutFires = 0;
 
     [Header("UI")]
     [SerializeField] private Canvas _finalCanvas;
@@ -25,12 +25,16 @@ public class LevelManager : MonoBehaviour
     private void Awake()
     {
         DontDestroyOnLoad(this.gameObject);
+
         if(Instance == null) { Instance = this; }
-        else if (Instance != this) {Destroy(this.gameObject); }
+        else if (Instance != this) 
+        {
+            Destroy(this.gameObject); 
+        }
         _extinguishedFires = 0;
         _burnedOutFires = 0;
 
-        _finalCanvas.gameObject.SetActive(true);
+        _finalCanvas.gameObject.SetActive(false);
     }
 
     private void OnEnable()
@@ -45,7 +49,7 @@ public class LevelManager : MonoBehaviour
     private void OnDisable()
     {
         EventBus.OnExtinguished -= CountExtinguishedFires;
-        EventBus.OnExtinguished -= AddBurnedOutFires;
+        EventBus.OnBurnedOut -= AddBurnedOutFires;
 
         _retryButton.onClick.RemoveListener(RetryLevel);
         _returnButton.onClick.RemoveListener(ReturnMainMenu);
@@ -65,12 +69,15 @@ public class LevelManager : MonoBehaviour
 
     private void CheckWinLoseCondition()
     {
-        int totalInactiveFires = _extinguishedFires + _burnedOutFires;
-
-        if (totalInactiveFires >= IIgnitableCount.Instance.IignitableCount)
+        if(SceneManager.GetActiveScene().name == "Lvl1" || SceneManager.GetActiveScene().name == "Lvl2")
         {
-            if(_extinguishedFires >= totalInactiveFires) { EndGame(true); }
-            else { EndGame(false); }
+            int totalInactiveFires = _extinguishedFires + _burnedOutFires;
+
+            if (totalInactiveFires >= IIgnitableCount.Instance.IignitableCount)
+            {
+                if(_extinguishedFires >= _burnedOutFires) { EndGame(true); }
+                else { EndGame(false); }
+            }
         }
     }
 
@@ -101,6 +108,7 @@ public class LevelManager : MonoBehaviour
     private void RetryLevel()
     {
         SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+        Time.timeScale = 1f;
     }
 
     private void ReturnMainMenu()
