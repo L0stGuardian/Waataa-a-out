@@ -30611,7 +30611,7 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 237175996}
         m_TargetAssemblyTypeName: ScenesManager, Assembly-CSharp
         m_MethodName: UnpauseGame
         m_Mode: 1
@@ -31122,7 +31122,7 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
+      - m_Target: {fileID: 237175996}
         m_TargetAssemblyTypeName: ScenesManager, Assembly-CSharp
         m_MethodName: PauseGame
         m_Mode: 1
