@@ -82,7 +82,8 @@ public class Materials : MonoBehaviour, IIgnitable
         _m_Animator = GetComponent<Animator>();
         _m_Animator.SetTrigger("CanBurn");
 
-        CheckSelfStatus();
+        _lastFireState = _actualFireState;
+
         EventBus.AddCountIgnitable(1);
 
         if(_actualFireState == FireState.CanBurn)

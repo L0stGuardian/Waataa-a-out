@@ -4,6 +4,7 @@ using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.UI;
 using UnityEngine.SceneManagement;
+using System.Collections;
 
 public class LevelManager : MonoBehaviour
 {
@@ -16,15 +17,18 @@ public class LevelManager : MonoBehaviour
 
     [Header("UI")]
     [SerializeField] private Canvas _finalCanvas;
-    [SerializeField] private TextMeshProUGUI _victoryFailText;
+    [SerializeField] private Sprite _imageVictory;
+    [SerializeField] private Sprite _imageFail;
+    [SerializeField] private Image _imageRenderer;
     [SerializeField] private TextMeshProUGUI _burnedOutText;
     [SerializeField] private TextMeshProUGUI _extinguishedText;
     [SerializeField] private Button _returnButton;
     [SerializeField] private Button _retryButton;
+    private bool _isReady = false;
 
     private void Awake()
     {
-        DontDestroyOnLoad(this.gameObject);
+        Instance = this;
 
         if(Instance == null) { Instance = this; }
         else if (Instance != this) 
@@ -35,6 +39,12 @@ public class LevelManager : MonoBehaviour
         _burnedOutFires = 0;
 
         _finalCanvas.gameObject.SetActive(false);
+    }
+
+    private IEnumerator Start()
+    {
+        yield return null;
+        _isReady = true;
     }
 
     private void OnEnable()
@@ -69,6 +79,7 @@ public class LevelManager : MonoBehaviour
 
     private void CheckWinLoseCondition()
     {
+        if (!_isReady) { return; } ;
         if(SceneManager.GetActiveScene().name == "Lvl1" || SceneManager.GetActiveScene().name == "Lvl2")
         {
             int totalInactiveFires = _extinguishedFires + _burnedOutFires;
@@ -86,8 +97,7 @@ public class LevelManager : MonoBehaviour
         _finalCanvas.gameObject.SetActive(true);
         if (isVictory)
         {
-            _victoryFailText.text = "Victory!";
-            _victoryFailText.color = Color.blue;
+            _imageRenderer.sprite = _imageVictory;
             StatsText();
             if(SceneManager.GetActiveScene().name == "Lvl1") 
             { 
@@ -97,8 +107,7 @@ public class LevelManager : MonoBehaviour
         }
         else
         {
-            _victoryFailText.text = "Fail";
-            _victoryFailText.color = Color.red;
+            _imageRenderer.sprite = _imageFail;
             StatsText();
         }
 
@@ -113,6 +122,7 @@ public class LevelManager : MonoBehaviour
 
     private void ReturnMainMenu()
     {
+        Time.timeScale = 1f;
         ScenesManager.Instance.LoadMenu();
     }
 
@@ -124,4 +134,6 @@ public class LevelManager : MonoBehaviour
         _extinguishedText.text = "Extinguished Fires: " + _extinguishedFires.ToString();
         _extinguishedText.color = Color.blue;
     }
+
 }
+
